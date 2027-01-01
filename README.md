@@ -83,6 +83,7 @@ A list of URLs where you can post your products.
 - [ ]  Programmable Web - [https://www.programmableweb.com/news/how-to-pitch-programmableweb-covering-your-news/2016/11/18](https://www.programmableweb.com/news/how-to-pitch-programmableweb-covering-your-news/2016/11/18)
 - [ ]  Robingood - [http://tools.robingood.com/](http://tools.robingood.com/)
 - [ ]  SaaSHub - [https://www.saashub.com/](https://www.saashub.com/)
+- [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs.
 - [ ]  Show HN - [https://news.ycombinator.com/showhn.html](https://news.ycombinator.com/showhn.html)
 - [ ]  SnapMunk - [https://www.snapmunk.com/submit-your-startup/](https://www.snapmunk.com/submit-your-startup/)
 - [ ]  Springwise - [http://springwise.com/tipus/](http://springwise.com/tipus/)
